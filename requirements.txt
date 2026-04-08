@@ -1,0 +1,17 @@
+# BiTechTeam Universal Intelligence System - Dependencies
+# Install only what you need based on your database
+
+# Core (always required)
+# No extra packages needed for SQLite
+
+# MongoDB support
+pymongo>=4.0.0
+
+# PostgreSQL support
+psycopg2-binary>=2.9.0
+
+# MySQL support
+mysql-connector-python>=8.0.0
+
+# Optional: export to Excel
+# openpyxl>=3.0.0
