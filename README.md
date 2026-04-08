@@ -45,13 +45,13 @@ Universal_v2/
 ├── main.py                  ← Entry point
 ├── requirements.txt
 ├── core/
-│   ├── banner.py            ← Dynamic hacker banner (fits any screen)
+│   ├── banner.py            ← Dynamic banner (fits any screen)
 │   ├── connector.py         ← Universal DB connector (Mongo/PG/MySQL/SQLite)
 │   ├── discovery.py         ← Schema auto-discovery + self-registration
 │   ├── intelligence.py      ← Universal CRUD + lookup engine
 │   └── security.py          ← Auth, roles, sessions, audit log
 └── utils/
-    └── display.py           ← Hacker-style terminal UI
+    └── display.py           ← Terminal UI
 ```
 
 ---
@@ -119,35 +119,5 @@ python main.py
 # 4. Select your DB type and enter connection URI
 # 5. System auto-discovers your schema and you're in
 ```
-
----
-
-## 🚀 NEXT STEPS (API Layer)
-
-When ready to expose as a REST API for web/mobile:
-
-```bash
-pip install fastapi uvicorn
-```
-
-```python
-# api.py
-from fastapi import FastAPI, Depends
-from core.connector import UniversalConnector
-from core.discovery import SchemaDiscovery
-
-app = FastAPI(title="Universal API")
-
-@app.get("/search")
-def search(q: str, collection: str):
-    # connect, discover, search
-    ...
-
-@app.get("/collections")
-def list_collections():
-    ...
-```
-
----
 
 *Universal Intelligence Core — Connect anything. Discover everything.*
